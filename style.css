@@ -1,0 +1,64 @@
+
+
+h1 { font-family: "Fira Sans Condensed", sans-serif;
+  font-weight: 800;
+  font-size: 50px;
+text-transform: uppercase;
+letter-spacing: 2px;
+padding: 0px;
+margin: 17px;
+}
+
+
+body { font-family: "Fira Sans Condensed", sans-serif;
+background-color: #e2f3f7 ;
+color: #00445d }
+
+#top p {margin-top: 0px ;
+font-family: "Fira Sans Condensed", sans-serif;
+font-size: 22px}
+
+
+a {color: #e2f3f7}
+
+.logo {width:150px}
+
+nav {
+  list-style-type: none;
+  display: flex;
+  gap: 25px;
+  margin: 0;
+  padding: 10px;
+  overflow: hidden;
+  background-color: #00445d;
+}
+
+nav li {
+  float: left;
+}
+
+nav li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 12px 20px;
+  text-decoration: none;
+  font-size: 20px;
+}
+
+nav li a:hover {
+  background-color: #111111;
+}
+
+header {margin-top: 0}
+
+
+input,
+select,
+textarea,
+button {
+  font-family: "Fira Sans Condensed", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  color: #00445d;
+}
